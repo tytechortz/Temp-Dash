@@ -1,0 +1,77 @@
+.header-container {
+    background-color: dodgerblue;
+    /* border-radius: 7px; */
+    height: 60px;
+}
+
+.app-header {
+    height: 60px;
+    line-height: 60px;
+    border-bottom: thin lightgrey solid;
+    background-color:skyblue;
+}
+
+.app-header--title {
+    font-size: 32px;
+    text-align: center;
+    font-family: 'Trebuchet MS';
+    color: darkblue;
+
+}
+
+
+
+/* .age-map-card {
+    background-color: lightblue;
+    height: 500px;
+    width: 750px;
+    vertical-align: bottom;
+}  */
+
+.card-header {
+    text-align: center;
+    color: white;
+    background-color: dodgerblue;
+}
+
+.age-controls-card {
+    background-color: lightcyan;
+}
+
+.fd-data-card {
+    background-color: rgba(14, 163, 250, 0.384);
+}
+
+.checklist-container {
+    background-color: lightskyblue;
+    border-radius: 7px;
+}
+
+.tot-rate-container {
+    background-color: lightskyblue;
+    border-radius: 7px;
+}
+
+.color-container {
+    background-color: lightskyblue;
+    border-radius: 7px;
+    height: 65px;
+}
+
+.style-container {
+    background-color: lightcyan;
+    border-radius: 7px;
+    height: 65px;
+}
+
+.tract-container {
+    background-color: lightskyblue;
+    border-radius: 7px;
+    height: 100px;
+}
+
+.lang-stats-container {
+    background-color: lightskyblue;
+    border-radius: 7px;
+    height: 100px;
+}
